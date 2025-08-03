@@ -1,0 +1,116 @@
+{
+  "project_info": {
+    "project_number": "95570566869",
+    "project_id": "zapiermobile-9",
+    "storage_bucket": "zapiermobile-9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95570566869:android:845dceef0d3c6b46708c5c",
+        "android_client_info": {
+          "package_name": "com.google.ai.edge.gallery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "95570566869-6jmj3q29ivbf82b89v8n1957vfd9k1en.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.google.ai.edge.gallery",
+            "certificate_hash": "c45422987a41f4f96f1082e83f0deb77d07eb925"
+          }
+        },
+        {
+          "client_id": "95570566869-9q7sqndofr0rjboljqb0q17utnksgkal.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.google.ai.edge.gallery",
+            "certificate_hash": "318b31f11234e75c033d75fe9af9a72128a48894"
+          }
+        },
+        {
+          "client_id": "95570566869-btttkvhdop1lvof68438ukn12nq94uu0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.google.ai.edge.gallery",
+            "certificate_hash": "cca46ca5222564783c99f9d26c7d6fde7420bb82"
+          }
+        },
+        {
+          "client_id": "95570566869-etb1r0vkp9ad9s1bbrkct1d7edpbrfb0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr0B2uO7ptojN86M2Vbkh5XG1RI1DoAFc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "95570566869-etb1r0vkp9ad9s1bbrkct1d7edpbrfb0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95570566869:android:119832162fd2cd1b708c5c",
+        "android_client_info": {
+          "package_name": "com.sam.zapiermobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "95570566869-7gfkkan07fe7flvosk4cagh1jbheb84o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sam.zapiermobile",
+            "certificate_hash": "cca46ca5222564783c99f9d26c7d6fde7420bb82"
+          }
+        },
+        {
+          "client_id": "95570566869-smfuiqch3p4q8bii6v9ef4vdvmjavf8g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sam.zapiermobile",
+            "certificate_hash": "318b31f11234e75c033d75fe9af9a72128a48894"
+          }
+        },
+        {
+          "client_id": "95570566869-v92lmq3fclhvtdt2ttcl0pu0c7sqilec.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sam.zapiermobile",
+            "certificate_hash": "c45422987a41f4f96f1082e83f0deb77d07eb925"
+          }
+        },
+        {
+          "client_id": "95570566869-etb1r0vkp9ad9s1bbrkct1d7edpbrfb0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr0B2uO7ptojN86M2Vbkh5XG1RI1DoAFc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "95570566869-etb1r0vkp9ad9s1bbrkct1d7edpbrfb0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
